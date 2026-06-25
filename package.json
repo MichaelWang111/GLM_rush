@@ -1,0 +1,17 @@
+{
+  "name": "glm_rush",
+  "version": "1.0.0",
+  "description": "GLM Coding Plan purchase monitor",
+  "main": "index.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs",
+    "launch-chrome": "node launch-chrome.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chrome-remote-interface": "^0.34.0"
+  }
+}
