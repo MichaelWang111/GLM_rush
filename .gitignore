@@ -1,0 +1,26 @@
+node_modules/
+debug/
+.chrome-debug/
+*.log
+
+# Local editor / IDE state
+.idea/
+.vscode/
+
+# Temporary diagnostics generated during development
+_*.mjs
+_*.py
+_*.patch
+*.tmp
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local reference project / private data
+rpa_gui_auto/
+*.xlsx
+*.xls
+
+# Tesseract artifacts are no longer used
+*.traineddata
